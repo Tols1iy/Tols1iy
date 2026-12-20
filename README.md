@@ -1,16 +1,20 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**Tols1iy/Tols1iy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ #[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=CA2ABF&width=435&lines=%D0%A7%D1%91-%D1%82%D0%BE+%D1%82%D1%83%D0%BF%D0%BB%D1%8E%2C+%D1%87%D1%91-%D1%82%D0%BE+%D0%B4%D0%B5%D0%BB%D0%B0%D1%8E)](https://git.io/typing-svg)
+</div>
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+## Гадкий фанат гадкой лакрицы
+
+
+
+- Приобщаюсь к селфхостингу
+- пытаюсь развиваться и не деградировать окончательно
+
+<p align="center">
+  <a href="https://i.imgur.com/Fh7B2F3.jpeg">
+    <img src="https://i.imgur.com/Fh7B2F3.jpeg" width="260" alt="Мой кот">
+  </a><br>
+  <i>Шерстяной обитающий рядом - мистер Эщеще</i>
+</p>
